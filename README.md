@@ -29,8 +29,9 @@ Possuo experiência profissional em implantação e suporte de sistemas. Atualme
 ### Desenvolvimento de jogos
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=godot" />
+  <img src="https://skillicons.dev/icons?i=godot,unreal" />
 </div>
+
 
 ### Ferramentas de desenvolvimento
 
