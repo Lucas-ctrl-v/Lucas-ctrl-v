@@ -72,9 +72,11 @@ Jogo independente de terror e sobrevivência com estética retrô, exploração,
 ## Estatísticas do GitHub
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Lucas-ctrl-v&show_icons=true&theme=github_dark&hide_border=true"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lucas-ctrl-v&layout=compact&theme=github_dark&hide_border=true"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Lucas-ctrl-v&theme=github_dark" width="100%"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Lucas-ctrl-v&theme=github_dark" width="48%"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Lucas-ctrl-v&theme=github_dark" width="48%"/>
 </div>
+
 
 ## Contato
 
